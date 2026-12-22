@@ -1,4 +1,4 @@
-# Hi, I’m Riri 🌷
+# Hi, I’m Risse ⭐
 
 **Aleianna Clarisse C. Contreras** · Developer in Manila, Philippines
 
